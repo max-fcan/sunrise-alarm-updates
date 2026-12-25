@@ -1,0 +1,8 @@
+{
+ "version": "3.1",
+ "new": "New versions load with one press: an Update button appears on the alarm's page when there is one.",
+ "file": "alarm-3.1.bin",
+ "size": 1433008,
+ "sha256": "b4ace69704bb987b489b4bed939b9e2370dd3f59c69b03ae5ad2477b532c5272",
+ "signature": "9319abeaff0521a22c2c3e993e2fc6fd4fa1c3ca2c00ad38f6b8ee46de06d9f89ecf02d1592942add6156fc367cd913b7b95fc6ff4057f951acf98bf0a7ecc94"
+}
