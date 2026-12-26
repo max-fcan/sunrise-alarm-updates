@@ -1,8 +1,8 @@
 {
- "version": "3.1",
- "new": "New versions load with one press: an Update button appears on the alarm's page when there is one.",
- "file": "alarm-3.1.bin",
- "size": 1433008,
- "sha256": "b4ace69704bb987b489b4bed939b9e2370dd3f59c69b03ae5ad2477b532c5272",
- "signature": "9319abeaff0521a22c2c3e993e2fc6fd4fa1c3ca2c00ad38f6b8ee46de06d9f89ecf02d1592942add6156fc367cd913b7b95fc6ff4057f951acf98bf0a7ecc94"
+ "version": "3.2",
+ "new": "Opens much faster, turns with the phone, and finds your area without a second window. Everything lines up now, on iPad too.",
+ "file": "alarm-3.2.bin",
+ "size": 1585344,
+ "sha256": "f198c5cd7113064781bd8f55b3fdfaab1abb9edb393c2d9322e7f8e04fc26a4c",
+ "signature": "5bd7cd59debfc3f3885024b4d172d6d6da6eab9c48c6e071de83699ec2dfd914c678f7df71452335f3f6539ce29f48a2ad17cf76afb04c84f5c80ba40cdad2b8"
 }
