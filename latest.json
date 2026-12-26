@@ -1,8 +1,8 @@
 {
- "version": "3.2",
- "new": "Opens much faster, turns with the phone, and finds your area without a second window. Everything lines up now, on iPad too.",
- "file": "alarm-3.2.bin",
- "size": 1585344,
- "sha256": "f198c5cd7113064781bd8f55b3fdfaab1abb9edb393c2d9322e7f8e04fc26a4c",
- "signature": "5bd7cd59debfc3f3885024b4d172d6d6da6eab9c48c6e071de83699ec2dfd914c678f7df71452335f3f6539ce29f48a2ad17cf76afb04c84f5c80ba40cdad2b8"
+ "version": "3.3",
+ "new": "The page says when something did not work, and keeps what you had set. A deleted alarm can be brought back, and larger text fits everywhere.",
+ "file": "alarm-3.3.bin",
+ "size": 1589744,
+ "sha256": "37d73e23daf5f0734521518f84d86103c312a8da53526c264990f135803e668c",
+ "signature": "e565605ab153f21c007cc11d8678746cffd055ab6de04a2445ae51ec39241311eccf8d618f908cce085d0d8b12e038551ba69d169a8ada571be2f6c7d646c921"
 }
