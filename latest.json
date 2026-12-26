@@ -1,8 +1,8 @@
 {
- "version": "3.3",
- "new": "The page says when something did not work, and keeps what you had set. A deleted alarm can be brought back, and larger text fits everywhere.",
- "file": "alarm-3.3.bin",
- "size": 1589744,
- "sha256": "37d73e23daf5f0734521518f84d86103c312a8da53526c264990f135803e668c",
- "signature": "e565605ab153f21c007cc11d8678746cffd055ab6de04a2445ae51ec39241311eccf8d618f908cce085d0d8b12e038551ba69d169a8ada571be2f6c7d646c921"
+ "version": "3.4",
+ "new": "New versions can be tried on /staging first, on a practice copy of the alarm.",
+ "file": "alarm-3.4.bin",
+ "size": 1594272,
+ "sha256": "0f348f478467a726f5506a44396590477d81f9f813cd313846cd2dc08eb12c6f",
+ "signature": "0b9a94037b1c0dc0098227b69144d797df111447b30d0a644bf7446900f62d33a36195deaa17fefe9b6eefc2a833ec0cb767e5ad7de08f2bec47968387f6a800"
 }
