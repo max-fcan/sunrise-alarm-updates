@@ -1,8 +1,8 @@
 {
- "version": "3.4",
- "new": "New versions can be tried on /staging first, on a practice copy of the alarm.",
- "file": "alarm-3.4.bin",
- "size": 1594272,
- "sha256": "0f348f478467a726f5506a44396590477d81f9f813cd313846cd2dc08eb12c6f",
- "signature": "0b9a94037b1c0dc0098227b69144d797df111447b30d0a644bf7446900f62d33a36195deaa17fefe9b6eefc2a833ec0cb767e5ad7de08f2bec47968387f6a800"
+ "version": "3.5",
+ "new": "The lamp in the picture looks like soft glass now, with the view shimmering through, until it lights up. Its light fills the room as it gets brighter, on the phone as on a computer.",
+ "file": "alarm-3.5.bin",
+ "size": 1597424,
+ "sha256": "2db01a3a34e6ee6998217667bd2b8967265574bdfa63d806ff39fce0ff44ba2f",
+ "signature": "e6e8ce0932a8947e6ecfe5f01d75386caf0fc6c8b1314ca129e7a9de1bb796efb6613af8a6ab659a283a21b852725d475dcbca7a66c9021bd0d123bf6da86645"
 }
