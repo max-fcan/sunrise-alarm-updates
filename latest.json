@@ -1,8 +1,8 @@
 {
- "version": "3.5",
- "new": "The lamp in the picture looks like soft glass now, with the view shimmering through, until it lights up. Its light fills the room as it gets brighter, on the phone as on a computer.",
- "file": "alarm-3.5.bin",
- "size": 1597424,
- "sha256": "2db01a3a34e6ee6998217667bd2b8967265574bdfa63d806ff39fce0ff44ba2f",
- "signature": "e6e8ce0932a8947e6ecfe5f01d75386caf0fc6c8b1314ca129e7a9de1bb796efb6613af8a6ab659a283a21b852725d475dcbca7a66c9021bd0d123bf6da86645"
+ "version": "3.5.2",
+ "new": "The sunrise always starts with the first glow, also when the alarm is only a few minutes away. The weather is what is measured near you right now, not a forecast, and the light in the picture follows it. On the phone, day looks like day.",
+ "file": "alarm-3.5.2.bin",
+ "size": 1600368,
+ "sha256": "0b15b2c711772646cc21d51b8d05aff29b8a0dcc787c925ef8f83425a6b42fda",
+ "signature": "5a2f699f3b77020946707d1616e2fca1964653fdeba3bc0a3b0e3338939ab93ab0a9db93647c750cdcfe1d07da2525c1224f210e23b7850c65d92318d28fc79d"
 }
