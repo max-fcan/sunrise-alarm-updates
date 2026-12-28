@@ -1,8 +1,8 @@
 {
- "version": "3.5.2",
- "new": "The sunrise always starts with the first glow, also when the alarm is only a few minutes away. The weather is what is measured near you right now, not a forecast, and the light in the picture follows it. On the phone, day looks like day.",
- "file": "alarm-3.5.2.bin",
- "size": 1600368,
- "sha256": "0b15b2c711772646cc21d51b8d05aff29b8a0dcc787c925ef8f83425a6b42fda",
- "signature": "5a2f699f3b77020946707d1616e2fca1964653fdeba3bc0a3b0e3338939ab93ab0a9db93647c750cdcfe1d07da2525c1224f210e23b7850c65d92318d28fc79d"
+ "version": "3.5.3",
+ "new": "The picture stays sharp in any weather, the books too. Rain takes far less work. The page opens two to three times as fast, and the lamp follows the slider smoothly, also on a slow computer or phone.",
+ "file": "alarm-3.5.3.bin",
+ "size": 1604768,
+ "sha256": "3cef5b565e9932cf5c6867e49a23c1984534f63c58b5f954d239c2f7727e8523",
+ "signature": "d1d42d5670e7b022e2c6a55979304a8250f8c65c72f751db3283b81e9fea907bce17d220926174bcf02ffc6f0b587271dc7195db8a06e2c48ad45247f214a6fc"
 }
