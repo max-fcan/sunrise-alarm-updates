@@ -1,8 +1,8 @@
 {
- "version": "3.5.3",
- "new": "The picture stays sharp in any weather, the books too. Rain takes far less work. The page opens two to three times as fast, and the lamp follows the slider smoothly, also on a slow computer or phone.",
- "file": "alarm-3.5.3.bin",
- "size": 1604768,
- "sha256": "3cef5b565e9932cf5c6867e49a23c1984534f63c58b5f954d239c2f7727e8523",
- "signature": "d1d42d5670e7b022e2c6a55979304a8250f8c65c72f751db3283b81e9fea907bce17d220926174bcf02ffc6f0b587271dc7195db8a06e2c48ad45247f214a6fc"
+ "version": "3.6",
+ "new": "Adaptive lighting: the lamp follows the day by itself, bright at noon, warm and dim at night. One switch under Lamp turns it on.",
+ "file": "alarm-3.6.bin",
+ "size": 1610096,
+ "sha256": "852d41f7bf1e10c34e4161719e682abcd32d6fbb83c8b2645fb7cf953f52ea9c",
+ "signature": "62bdaa0732867f95ea2a8d1269f05ab9627cf522adf08c60e1fc4c69912c30aef293171aaed648c8ce5bac0c2c840b4cb4020bcb04e930ca540535e45e8be12d"
 }
