@@ -1,8 +1,8 @@
 {
- "version": "3.6",
- "new": "Adaptive lighting: the lamp follows the day by itself, bright at noon, warm and dim at night. One switch under Lamp turns it on.",
- "file": "alarm-3.6.bin",
- "size": 1610096,
- "sha256": "852d41f7bf1e10c34e4161719e682abcd32d6fbb83c8b2645fb7cf953f52ea9c",
- "signature": "62bdaa0732867f95ea2a8d1269f05ab9627cf522adf08c60e1fc4c69912c30aef293171aaed648c8ce5bac0c2c840b4cb4020bcb04e930ca540535e45e8be12d"
+ "version": "3.7",
+ "new": "Copes with bad internet: after a power cut without internet the alarm still rings, the lamp no longer switches on hours late, and the page finds its way back by itself. The developer page lists when the Wi-Fi, the router or the internet was gone.",
+ "file": "alarm-3.7.bin",
+ "size": 1615216,
+ "sha256": "ded34ad584c7168c26a18ef086122d2d31450c730a9ba766d5d0c5a96338a5d4",
+ "signature": "344f42e5cdc3c270a35ac21776225a984caea54a519296cc652eaf23d17fc9e54d82705b42081b198d728d75333cd07a41846dc2eb04bfba62f43908d63899d5"
 }
