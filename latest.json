@@ -1,8 +1,8 @@
 {
- "version": "3.7",
- "new": "Copes with bad internet: after a power cut without internet the alarm still rings, the lamp no longer switches on hours late, and the page finds its way back by itself. The developer page lists when the Wi-Fi, the router or the internet was gone.",
- "file": "alarm-3.7.bin",
- "size": 1615216,
- "sha256": "ded34ad584c7168c26a18ef086122d2d31450c730a9ba766d5d0c5a96338a5d4",
- "signature": "344f42e5cdc3c270a35ac21776225a984caea54a519296cc652eaf23d17fc9e54d82705b42081b198d728d75333cd07a41846dc2eb04bfba62f43908d63899d5"
+ "version": "3.8",
+ "new": "An alarm that is switched off stays off, also when the plug is pulled right after. The switch only moves once the alarm has confirmed it, and the page says so when it didn't. The developer page lists what rang and what was switched.",
+ "file": "alarm-3.8.bin",
+ "size": 1618112,
+ "sha256": "ddb23f98941a0b56628638ace4231e2eeaeb6a7590898c11a444c5f023c969ff",
+ "signature": "fc89a238b2c2eb26a57d7a72f9c857ab85e17da3ba227cebf658c1a586d6e3800daa93f4ef3834b6ddb965c900bc9819cbbad77819f90199b3abab7a73ac20e0"
 }
